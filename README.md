@@ -16,3 +16,10 @@ Have a correction or a new society to add?
 3. Open a **Pull Request** back to `main` and we’ll review quickly.
 
 Thanks. Your contribution helps keep the dashboard accurate and up-to-date.
+
+## About this fork
+
+This fork carries the **DPYC — Don't Pester Your Customer** entry in
+`societies.csv`. DPYC is a protocol and community for API monetization over
+Bitcoin Lightning micropayments — see [dpyc-community](https://github.com/lonniev/dpyc-community)
+for the registry and governance.
